@@ -1,0 +1,4 @@
+this program is fast tools,  pls dowload Python on file python installer and add to PATH and open PowerShell on Administrator and type pip install PyInstaller or pip install pyinstaller.
+create folder (Fast tools) and click on folder shift + m1 and open on powershell type: python -m PyInstaller --onefile --uac-admin --noconsole  "Fast-Tools.py"
+.exe in folder dist
+pls don't close PowerShell on progress.
